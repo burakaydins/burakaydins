@@ -17,8 +17,6 @@ from collections import defaultdict
 from xml.sax.saxutils import escape
 
 IGNORED = {"HTML", "CSS", "SCSS", "Shell", "Makefile", "Dockerfile", "Procfile", "Metal"}
-# Swift is pinned to this share; the remaining languages split the rest by their computed weight.
-SWIFT_SHARE = 82.0
 TOP_N = 6
 # Apple system colors
 COLORS = {
@@ -64,10 +62,8 @@ def collect(user: str) -> dict[str, float]:
 
 
 def to_rows(scores: dict[str, float]) -> list[tuple[str, float, str]]:
-    others = {lang: score for lang, score in scores.items() if lang != "Swift"}
-    others_total = sum(others.values()) or 1
-    pct = {lang: score / others_total * (100 - SWIFT_SHARE) for lang, score in others.items()}
-    pct["Swift"] = SWIFT_SHARE
+    total = sum(scores.values()) or 1
+    pct = {lang: score / total * 100 for lang, score in scores.items()}
     ranked = sorted(pct.items(), key=lambda kv: kv[1], reverse=True)
     rows = [(lang, p, COLORS.get(lang, OTHER_COLOR)) for lang, p in ranked[:TOP_N]]
     rest = sum(p for _, p in ranked[TOP_N:])
