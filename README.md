@@ -27,9 +27,16 @@
     </td>
   </tr>
   <tr>
-    <td colspan="2" valign="top">
+    <td width="50%" valign="top">
+      <h4><a href="https://burakaydins.github.io/doublo-site/">Double It: Doublo</a></h4>
+      <p>A merge puzzle for iPhone where cute characters take the place of numbers: 20 worlds, 220 characters, Game Center and iCloud sync.</p>
+      <img src="https://img.shields.io/badge/In_App_Store_review-0D96F6?style=flat-square&logo=appstore&logoColor=white" alt="In App Store review" />
+      <img src="https://img.shields.io/badge/SwiftUI-0D96F6?style=flat-square&logo=swift&logoColor=white" alt="SwiftUI" />
+      <img src="https://img.shields.io/badge/SpriteKit-F05138?style=flat-square&logo=swift&logoColor=white" alt="SpriteKit" />
+    </td>
+    <td width="50%" valign="top">
       <h4>Tavşan Niyeti</h4>
-      <img src="https://img.shields.io/badge/Coming_soon_on_the_App_Store-0D96F6?style=flat-square&logo=appstore&logoColor=white" alt="Coming soon on the App Store" />
+      <img src="https://img.shields.io/badge/In_App_Store_review-0D96F6?style=flat-square&logo=appstore&logoColor=white" alt="In App Store review" />
     </td>
   </tr>
 </table>
