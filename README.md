@@ -28,14 +28,15 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4><a href="https://burakaydins.github.io/doublo-site/">Double It: Doublo</a></h4>
+      <h4><a href="https://github.com/burakaydins/Doublo">Double It: Doublo</a></h4>
       <p>A merge puzzle for iPhone where cute characters take the place of numbers: 20 worlds, 220 characters, Game Center and iCloud sync.</p>
       <img src="https://img.shields.io/badge/In_App_Store_review-0D96F6?style=flat-square&logo=appstore&logoColor=white" alt="In App Store review" />
       <img src="https://img.shields.io/badge/SwiftUI-0D96F6?style=flat-square&logo=swift&logoColor=white" alt="SwiftUI" />
       <img src="https://img.shields.io/badge/SpriteKit-F05138?style=flat-square&logo=swift&logoColor=white" alt="SpriteKit" />
     </td>
     <td width="50%" valign="top">
-      <h4>Tavşan Niyeti</h4>
+      <h4><a href="https://github.com/burakaydins/tavsan-niyeti">Tavşan Niyeti</a></h4>
+      <p>The street-corner fortune rabbit, in your pocket: pick a category and the rabbit draws an envelope with a four-line Turkish folk rhyme. 15 categories, 1,500 rhymes.</p>
       <img src="https://img.shields.io/badge/In_App_Store_review-0D96F6?style=flat-square&logo=appstore&logoColor=white" alt="In App Store review" />
     </td>
   </tr>
