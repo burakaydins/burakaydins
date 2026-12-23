@@ -35,9 +35,9 @@
       <img src="https://img.shields.io/badge/SpriteKit-F05138?style=flat-square&logo=swift&logoColor=white" alt="SpriteKit" />
     </td>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/burakaydins/tavsan-niyeti">Tavşan Niyeti</a></h4>
+      <h4><a href="https://apps.apple.com/tr/app/tav%C5%9Fan-niyeti/id6836109874">Tavşan Niyeti</a></h4>
       <p>The street-corner fortune rabbit, in your pocket: pick a category and the rabbit draws an envelope with a four-line Turkish folk rhyme. 15 categories, 1,500 rhymes.</p>
-      <img src="https://img.shields.io/badge/In_App_Store_review-0D96F6?style=flat-square&logo=appstore&logoColor=white" alt="In App Store review" />
+      <a href="https://apps.apple.com/tr/app/tav%C5%9Fan-niyeti/id6836109874"><img src="https://img.shields.io/badge/Download_on_the_App_Store-0D96F6?style=flat-square&logo=appstore&logoColor=white" alt="Download on the App Store" /></a>
     </td>
   </tr>
 </table>
