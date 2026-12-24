@@ -40,6 +40,17 @@
       <a href="https://apps.apple.com/tr/app/tav%C5%9Fan-niyeti/id6836109874"><img src="https://img.shields.io/badge/Download_on_the_App_Store-0D96F6?style=flat-square&logo=appstore&logoColor=white" alt="Download on the App Store" /></a>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4><a href="https://burakaydins.github.io/">Alın Teri (Hours Worth)</a></h4>
+      <p>See how many workdays a price costs you before you buy: installments, subscriptions, savings goals, widgets and price tag scanning. In Turkish and English.</p>
+      <img src="https://img.shields.io/badge/Coming_soon-0D96F6?style=flat-square&logo=appstore&logoColor=white" alt="Coming soon" />
+      <img src="https://img.shields.io/badge/SwiftUI-0D96F6?style=flat-square&logo=swift&logoColor=white" alt="SwiftUI" />
+      <img src="https://img.shields.io/badge/SwiftData-5E5CE6?style=flat-square&logo=apple&logoColor=white" alt="SwiftData" />
+      <img src="https://img.shields.io/badge/WidgetKit-34C759?style=flat-square&logo=apple&logoColor=white" alt="WidgetKit" />
+    </td>
+    <td width="50%" valign="top"></td>
+  </tr>
 </table>
 
 <br />
