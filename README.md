@@ -22,7 +22,7 @@
     <td width="50%" valign="top">
       <h4><a href="https://burakaydins.github.io/">Alın Teri (Hours Worth)</a></h4>
       <p>See how many workdays a price costs you before you buy: installments, subscriptions, savings goals, widgets and price tag scanning. In Turkish and English.</p>
-      <img src="https://img.shields.io/badge/Coming_soon-0D96F6?style=flat-square&logo=appstore&logoColor=white" alt="Coming soon" />
+      <img src="https://img.shields.io/badge/Coming_soon_to_the_App_Store-0D96F6?style=flat-square&logo=appstore&logoColor=white" alt="Coming soon to the App Store" />
       <img src="https://img.shields.io/badge/SwiftUI-0D96F6?style=flat-square&logo=swift&logoColor=white" alt="SwiftUI" />
       <img src="https://img.shields.io/badge/SwiftData-5E5CE6?style=flat-square&logo=apple&logoColor=white" alt="SwiftData" />
       <img src="https://img.shields.io/badge/WidgetKit-34C759?style=flat-square&logo=apple&logoColor=white" alt="WidgetKit" />
@@ -32,7 +32,7 @@
     <td width="50%" valign="top">
       <h4><a href="https://github.com/burakaydins/Doublo">Double It: Doublo</a></h4>
       <p>A merge puzzle for iPhone where cute characters take the place of numbers: 20 worlds, 220 characters, Game Center and iCloud sync.</p>
-      <img src="https://img.shields.io/badge/In_App_Store_review-0D96F6?style=flat-square&logo=appstore&logoColor=white" alt="In App Store review" />
+      <img src="https://img.shields.io/badge/Coming_soon_to_the_App_Store-0D96F6?style=flat-square&logo=appstore&logoColor=white" alt="Coming soon to the App Store" />
       <img src="https://img.shields.io/badge/SwiftUI-0D96F6?style=flat-square&logo=swift&logoColor=white" alt="SwiftUI" />
       <img src="https://img.shields.io/badge/SpriteKit-F05138?style=flat-square&logo=swift&logoColor=white" alt="SpriteKit" />
     </td>
