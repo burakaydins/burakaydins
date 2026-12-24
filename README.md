@@ -20,10 +20,12 @@
       <img src="https://img.shields.io/badge/GitHub_Pages-222222?style=flat-square&logo=githubpages&logoColor=white" />
     </td>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/burakaydins/melodikit">melodikit</a></h4>
-      <p>A Spring Boot web app for managing songs, genres, and playlists with Thymeleaf, Spring MVC, and an H2 database.</p>
-      <img src="https://img.shields.io/badge/Java-D2691E?style=flat-square&logo=openjdk&logoColor=white" />
-      <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" />
+      <h4><a href="https://burakaydins.github.io/">Alın Teri (Hours Worth)</a></h4>
+      <p>See how many workdays a price costs you before you buy: installments, subscriptions, savings goals, widgets and price tag scanning. In Turkish and English.</p>
+      <img src="https://img.shields.io/badge/Coming_soon-0D96F6?style=flat-square&logo=appstore&logoColor=white" alt="Coming soon" />
+      <img src="https://img.shields.io/badge/SwiftUI-0D96F6?style=flat-square&logo=swift&logoColor=white" alt="SwiftUI" />
+      <img src="https://img.shields.io/badge/SwiftData-5E5CE6?style=flat-square&logo=apple&logoColor=white" alt="SwiftData" />
+      <img src="https://img.shields.io/badge/WidgetKit-34C759?style=flat-square&logo=apple&logoColor=white" alt="WidgetKit" />
     </td>
   </tr>
   <tr>
@@ -39,17 +41,6 @@
       <p>The street-corner fortune rabbit, in your pocket: pick a category and the rabbit draws an envelope with a four-line Turkish folk rhyme. 15 categories, 1,500 rhymes.</p>
       <a href="https://apps.apple.com/tr/app/tav%C5%9Fan-niyeti/id6836109874"><img src="https://img.shields.io/badge/Download_on_the_App_Store-0D96F6?style=flat-square&logo=appstore&logoColor=white" alt="Download on the App Store" /></a>
     </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4><a href="https://burakaydins.github.io/">Alın Teri (Hours Worth)</a></h4>
-      <p>See how many workdays a price costs you before you buy: installments, subscriptions, savings goals, widgets and price tag scanning. In Turkish and English.</p>
-      <img src="https://img.shields.io/badge/Coming_soon-0D96F6?style=flat-square&logo=appstore&logoColor=white" alt="Coming soon" />
-      <img src="https://img.shields.io/badge/SwiftUI-0D96F6?style=flat-square&logo=swift&logoColor=white" alt="SwiftUI" />
-      <img src="https://img.shields.io/badge/SwiftData-5E5CE6?style=flat-square&logo=apple&logoColor=white" alt="SwiftData" />
-      <img src="https://img.shields.io/badge/WidgetKit-34C759?style=flat-square&logo=apple&logoColor=white" alt="WidgetKit" />
-    </td>
-    <td width="50%" valign="top"></td>
   </tr>
 </table>
 
